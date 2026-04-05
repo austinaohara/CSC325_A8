@@ -13,10 +13,18 @@ public class Student extends Human {
 	private String address;
 	// Stores the student's GPA.
 	private double gpa;
+	// Stores the student's completed credits.
+	private int credits;
 
 	// Creates a student with a name and age.
 	public Student(String name, int age) {
 		super(name, (short) age);
+	}
+
+	// Creates a student with a name, age, and credits.
+	public Student(String name, int age, int credits) {
+		super(name, (short) age);
+		this.credits = credits;
 	}
 
 	@Override
@@ -39,5 +47,15 @@ public class Student extends Human {
 	// Updates the student's GPA.
 	public void setGpa(double gpa) {
 		this.gpa = gpa;
+	}
+
+	// Returns the student's credits.
+	public int getCredits() {
+		return credits;
+	}
+
+	// Updates the student's credits.
+	public void setCredits(int credits) {
+		this.credits = credits;
 	}
 }
