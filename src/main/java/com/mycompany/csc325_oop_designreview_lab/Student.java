@@ -58,4 +58,9 @@ public class Student extends Human {
 	public void setCredits(int credits) {
 		this.credits = credits;
 	}
+
+	@Override
+	public String toString() {
+		return "Student{name='" + getName() + "', age=" + getAge() + ", credits=" + credits + ", gpa=" + gpa + "}";
+	}
 }
